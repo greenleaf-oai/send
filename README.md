@@ -32,7 +32,7 @@ This repository is archived. In May 2021, Mozilla removed Mozilla trademarks fro
 
 ## What it does
 
-A file sharing experiment which allows you to send encrypted files to other users.
+An archived file sharing experiment that allows you to send encrypted files to other users.
 
 ---
 

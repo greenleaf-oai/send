@@ -15,5 +15,12 @@ describe('FileSender', function() {
       assert.ok(file.id);
       assert.equal(file.name, archive.name);
     });
+
+    it('throws when cancelled before upload starts', async function() {
+      const fs = new FileSender();
+      fs.cancel();
+
+      await assert.rejects(fs.upload(archive), e => e.message === '0');
+    });
   });
 });
